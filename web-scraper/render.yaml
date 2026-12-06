@@ -3,6 +3,7 @@ services:
     name: web-scraper
     runtime: node
     plan: free
+    rootDir: web-scraper
     buildCommand: cd client && npm ci && npm run build && cd ../server && npm ci
     startCommand: cd server && npm start
     healthCheckPath: /api/health
