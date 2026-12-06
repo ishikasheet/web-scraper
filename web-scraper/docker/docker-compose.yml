@@ -1,0 +1,12 @@
+# Optional: same container as the manual steps, started with one command
+#   docker compose -f docker/docker-compose.yml up -d
+services:
+  mongo:
+    image: mongo:7
+    container_name: mongo-webscraper
+    ports:
+      - "27017:27017"
+    volumes:
+      - webscraper_data:/data/db
+volumes:
+  webscraper_data:
